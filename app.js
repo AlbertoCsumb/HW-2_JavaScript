@@ -1,3 +1,7 @@
+// <!-- Alberto Rodriguez -->
+//  <!-- 9-28-25 -->
+//   <!-- hw Js -->
+
 // Helpers
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
